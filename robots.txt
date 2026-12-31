@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrabaneek.github.io/shrabanee-kunti-portfolio/sitemap.xml
